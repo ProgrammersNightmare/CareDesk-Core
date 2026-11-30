@@ -1,0 +1,22 @@
+{
+    "name": "caredesk-core",
+    "version": "1.0.0",
+    "description": "Configurable web application and request tracker for clinics and chemists built with Typescript, Express, and Node SQLite.",
+    "type": "module",
+    "main": "dist/server.js",
+    "scripts": {
+        "start": "tsx src/server.ts",
+        "dev": "tsx watch src/server.ts",
+        "build": "tsc",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "express": "^4.21.2"
+    },
+    "devDependencies": {
+        "@types/express": "5.0.6",
+        "@types/node": "^22.10.0",
+        "tsx": "^4.19.2",
+        "typescript": "5.7.2"
+    }
+}

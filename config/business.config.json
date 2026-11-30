@@ -1,0 +1,31 @@
+{
+  "businessType": "chemist",
+  "businessName": "Meru Care Chemist & Diagnostics",
+  "tagline": "Your Trusted Partner in Health and Wellness",
+  "businessDescription": "CareDesk is a comprehensive healthcare management platform designed to streamline patient care, enhance communication between healthcare providers, and improve overall operational efficiency. Our platform offers a range of features including appointment scheduling, electronic health records (EHR) management, telemedicine capabilities, and analytics tools to support data-driven decision making. CareDesk aims to empower healthcare organizations to deliver high-quality care while optimizing their workflows and reducing administrative burdens.",
+  "phoneNumber": "+254 712 345 678",
+  "email": "info@merucarechemist.co.ke",
+  "address": "ground floor, Meru Plaza, Meru Town, Kenya",
+  "hours": "Monday - Friday: 8:00 AM - 6:00 PM | Saturday: 9:00 AM - 4:00 PM | Sunday: Closed",
+  "requestLabel": "Request / Inquiry",
+  "offerings": [
+    {
+        "id": "prescription-dispensing",
+        "name": "Prescription & Refill Check",
+        "description": "We provide prescription dispensing services, ensuring that patients receive their medications accurately and on time. Our team is dedicated to verifying prescriptions and offering refill checks to maintain continuity of care.",
+        "turnaroundLabel": "Reply within 30 minutes"
+    },
+    {
+        "id": "otc-essentials",
+        "name": "Over-the-Counter & First Aid Essentials",
+        "description": "We offer a wide range of over-the-counter products to support your health and wellness needs. From pain relief to cold and flu remedies, our selection is designed to provide convenient access to essential medications.",
+        "turnaroundLabel": "in-store & pickup available"
+    },
+    {
+        "id": "health-consultation",
+        "name": "Pharmacist Guidance",
+        "description": "Our knowledgeable staff is available to provide health consultations and advice on various medical conditions. We aim to educate and guide patients in making informed decisions about their health.",
+        "turnaroundLabel": "During open hours"
+    }
+  ]
+}
